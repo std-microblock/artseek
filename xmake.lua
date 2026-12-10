@@ -1,5 +1,5 @@
 set_project("artseek")
-set_version("0.1.1")
+set_version("0.1.2")
 set_languages("c++20")
 
 add_rules("mode.debug", "mode.release")
